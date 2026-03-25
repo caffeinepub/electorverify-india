@@ -1,0 +1,22 @@
+export const voterPhotos: Record<string, string> = {
+  XCX10001:
+    "/assets/uploads/whatsapp_image_2026-03-25_at_9.16.11_pm_1-019d25b2-11dc-720a-a040-01980b4baea7-1.jpeg",
+  XCX10002:
+    "/assets/uploads/whatsapp_image_2026-03-25_at_9.19.29_pm-019d25b2-135d-7228-96fe-2f5413df1ae5-2.jpeg",
+  XCX10003:
+    "/assets/uploads/whatsapp_image_2026-03-25_at_9.19.30_pm_2-019d25b2-1309-77e9-8f9c-b9c6a28a6a91-3.jpeg",
+  XCX10004:
+    "/assets/uploads/whatsapp_image_2026-03-25_at_9.16.11_pm_2-019d25b2-1359-77ce-a17d-fe272d57f7f3-4.jpeg",
+  XCX10005:
+    "/assets/uploads/whatsapp_image_2026-03-25_at_9.16.11_pm-019d25b2-13ca-70aa-998a-ba57f9bc1816-5.jpeg",
+  XCX10006:
+    "/assets/uploads/whatsapp_image_2026-03-25_at_9.19.30_pm-019d25b2-13ff-751a-8537-9667a3c7e90a-6.jpeg",
+  XCX10007:
+    "/assets/uploads/whatsapp_image_2026-03-25_at_9.19.31_pm_1-019d25b2-1452-7652-b1ad-ffd15a1f9d58-7.jpeg",
+  XCX10008:
+    "/assets/uploads/whatsapp_image_2026-03-25_at_9.19.31_pm-019d25b2-1486-7738-8eeb-9c6cdc3c4cdf-8.jpeg",
+  XCX10009:
+    "/assets/uploads/whatsapp_image_2026-03-25_at_9.20.51_pm-019d25b2-14dd-770f-95e1-e42d6cf8d15c-9.jpeg",
+  XCX10010:
+    "/assets/uploads/whatsapp_image_2026-03-25_at_9.19.30_pm_1-019d25b2-15a2-7546-aac8-b044ecf5bde2-10.jpeg",
+};
